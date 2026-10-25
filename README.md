@@ -29,6 +29,9 @@ A curated collection of exceptional GitHub repositories, articles, websites, and
 - **[guided-review](./guided-review/)** - Claude Code plugin that turns code work into one page you can actually read. `guided-pr-review` turns any GitHub PR into chapters in reading order, diagrams drawn from the code, flags on the exact lines that matter, and Ask plus review comments right on the page. `guided-plan` does the same for a change before it is built: evidence, what changes where, risks, and the decisions that are yours, answered on the page. Inspired by @0xluffy's Guided Reviews. Install: `/plugin marketplace add samyakjain0606/awesome-learning-material` then `/plugin install guided-review@awesome-learning-material`
 - **[Pi](https://pi.dev/)** - Minimal, open-source terminal coding agent built on TypeScript extensions. Supports 15+ providers and hundreds of models, with tree-structured sessions, a package ecosystem, and multi-modal queuing. Designed for developers who prefer extensibility over prescriptive features.
 
+### AI Testing & Quality Assurance
+- **[Agent QA](https://github.com/vostride/agent-qa)** - Source-available QA harness for natural-language web and mobile regression tests, with a CLI, dashboard, MCP server, and run memory. Model, browser, or device-provider costs may apply.
+
 ## 📖 Articles & Websites
 
 ### Development Blogs & Resources
