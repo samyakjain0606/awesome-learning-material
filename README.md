@@ -12,6 +12,7 @@ A curated collection of exceptional GitHub repositories, articles, websites, and
 
 ### Automation & Workflows
 - **[n8n-workflows](https://github.com/Zie619/n8n-workflows)** - A collection of powerful n8n workflows for automation enthusiasts. Great resource for learning workflow automation patterns and best practices.
+- **[n8n task recovery example](https://github.com/lqshow/awesome-n8n-workflows/blob/6b46c9751881a513098cab4be4b27ae1189a2517/workflows/seedance-task-recovery/README.md)** - Import a small workflow that looks up an existing video job by ID. The included test cases distinguish pending work, failure and a finished task with no video link.
 
 ### AI & Context Engineering
 - **[Context Engineering Intro](https://github.com/coleam00/context-engineering-intro)** - Comprehensive introduction to context engineering techniques. Essential reading for anyone working with AI systems and prompt optimization.
